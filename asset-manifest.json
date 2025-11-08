@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/calendar-app/static/css/main.200e9953.css",
+    "main.js": "/calendar-app/static/js/main.58d03df4.js",
+    "static/js/453.a6a779f8.chunk.js": "/calendar-app/static/js/453.a6a779f8.chunk.js",
+    "index.html": "/calendar-app/index.html",
+    "main.200e9953.css.map": "/calendar-app/static/css/main.200e9953.css.map",
+    "main.58d03df4.js.map": "/calendar-app/static/js/main.58d03df4.js.map",
+    "453.a6a779f8.chunk.js.map": "/calendar-app/static/js/453.a6a779f8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.200e9953.css",
+    "static/js/main.58d03df4.js"
+  ]
+}
